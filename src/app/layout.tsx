@@ -1,7 +1,6 @@
 // /app/layout.tsx
 import "./globals.css";
 import Link from "next/link";
-import LanguageSwitcher from "@/components/LanguageSwitcher";
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -16,7 +15,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Link href="/" className="font-semibold text-gray-900 hover:opacity-80">
               businessenglish.vip
             </Link>
-            <LanguageSwitcher />
           </div>
         </header>
 
