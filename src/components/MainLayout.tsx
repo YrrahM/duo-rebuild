@@ -1,7 +1,6 @@
 // src/components/MainLayout.tsx  (Server Component — no "use client")
 import Link from "next/link";
 import Footer from "@/components/Footer";
-import LanguageSwitcher from "@/components/LanguageSwitcher"; // client component is fine here
 
 export default function MainLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -18,11 +17,6 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
           <Link href="/" className="font-semibold text-gray-900 hover:opacity-80">
             businessenglish.vip
           </Link>
-
-          {/* Right: language switcher (client component) */}
-          <div className="shrink-0">
-            <LanguageSwitcher />
-          </div>
         </div>
       </header>
 
